@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+    <url>
+        <loc>https://hanny-meow.github.io/andplus/</loc>
+    </url>
+
+    <url>
+        <loc>https://hanny-meow.github.io/andplus/news.html</loc>
+
+        <image:image>
+            <image:loc>https://hanny-meow.github.io/andplus/images/lampa.jpg</image:loc>
+            <image:title>Лампа ANDPLUS</image:title>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://hanny-meow.github.io/andplus/images/gel.jpg</image:loc>
+            <image:title>Гель для лица ANDPLUS</image:title>
+        </image:image>
+
+    </url>
+
+</urlset>
