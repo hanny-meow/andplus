@@ -9,23 +9,3 @@
 
 <urlset
 
-
-    <url>
-        <loc>https://hanny-meow.github.io/andplus/news.html</loc>
-
-        <image:image>
-            <image:loc>https://hanny-meow.github.io/andplus/img/andplusbag 22.5 black.jpg</image:loc>
-            <image:title>Лампа ANDPLUS Light Object 20.2</image:title>
-            <image:caption>Дизайнерская настольная лампа</image:caption>
-        </image:image>
-
-        <image:image>
-            <image:loc>https://hanny-meow.github.io/andplus/img/andplusbag m 22.3 beige.jpg</image:loc>
-            <image:title>Лампа ANDPLUS Light Object 20.2</image:title>
-            <image:caption>Увлажняющий гель для лица</image:caption>
-        </image:image>
-
-    </url>
-  
-
-</urlset>
