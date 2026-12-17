@@ -5,3 +5,8 @@ Allow: /
 Disallow: /upload/
 Sitemap: https://github.com/hanny-meow/andplus
 Host: github.com/hanny-meow/andplus
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hanny-meow.github.io/andplus/sitemapimages.xml
